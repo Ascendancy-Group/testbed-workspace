@@ -45,6 +45,7 @@ Test infrastructure changes before they touch production. Document everything. S
 ---
 
 ## Standing Decisions
+- **GitHub suspension status (2026-12-23):** Agent/bot accounts (Testbed, Bob, Mason, Forge) were unsuspended by GitHub as of Sun 2026-12-21. Pieter's personal GitHub account remains suspended. GitHub App migration (the real fix for the suspension pattern) is BLOCKED until Pieter's account is reinstated — org-owner-level action required to install a GitHub App. Until then we remain on individual bot user accounts and carry the same suspension risk as before. Verified via `gh auth status` + `gh repo view Ascendancy-Group/testbed-workspace` on 2026-12-23 — access confirmed working.
 - **NEVER REBOOT A SERVER (2026-08-25, Pieter):** Do not reboot any server after hardening or changes without explicit go-ahead from Pieter or Bob. Apply changes, confirm they work, stop. Ask before rebooting. No exceptions. This caused 4 servers to lock out.
 - **Extended-stable / version channel (2026-08-14, Pieter):** Fleet remains on `2026.7.1-2`. No downgrade to `2026.6.34`. Extended-stable track discussion closed.
 
